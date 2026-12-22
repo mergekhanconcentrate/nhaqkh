@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Xcode — per-user state (window layout, breakpoints, scheme ordering)
+xcuserdata/
+*.xcuserstate
+
+# Xcode — build output
+build/
+DerivedData/
+*.xcarchive
+*.dSYM
+*.dSYM.zip
+*.hmap
+*.ipa
+*.moved-aside
+
+# Pine corpus — third-party scripts fetched by tools/pine-corpus/fetch.py
+.pine-corpus/
+
+# Local build counter written by tools/bump-build-number.sh
+.build-number
